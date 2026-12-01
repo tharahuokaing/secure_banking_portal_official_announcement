@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Official Announcement | HUOKAING THARA BANK 1 &amp; 2</title>
+    <link rel="icon" href="bank.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #f4f7f6;
+            --card-bg: #ffffff;
+            --text-primary: #2d3436;
+            --text-heading: #1a252f;
+            --text-secondary: #636e72;
+            --accent-color: #009432;
+            --accent-glow: rgba(0, 148, 50, 0.15);
+            --border-color: #dcdde1;
+            --banner-bg: linear-gradient(135deg, #1e272e, #2f3640);
+            --shadow-color: rgba(0, 0, 0, 0.08);
+        }
+
+        body.dark-mode {
+            --bg-color: #0f1419;
+            --card-bg: #182028;
+            --text-primary: #e0e6ed;
+            --text-heading: #ffffff;
+            --text-secondary: #9aa5b1;
+            --accent-color: #00d26a;
+            --accent-glow: rgba(0, 210, 106, 0.15);
+            --border-color: #2c3846;
+            --banner-bg: linear-gradient(135deg, #0b192c, #1e3e62);
+            --shadow-color: rgba(0, 0, 0, 0.5);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            font-family: 'Kantumruy Pro', 'Poppins', sans-serif;
+            line-height: 1.75;
+            padding: 20px 15px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 100%;
+        }
+
+        /* Top Bar */
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: var(--card-bg);
+            padding: 14px 22px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 4px 12px var(--shadow-color);
+            margin-bottom: 20px;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .brand img {
+            width: 36px;
+            height: 36px;
+            object-fit: contain;
+            border-radius: 6px;
+        }
+
+        .brand-title {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--text-heading);
+        }
+
+        .theme-btn {
+            padding: 8px 14px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            font-family: inherit;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            background-color: var(--card-bg);
+            color: var(--text-primary);
+            cursor: pointer;
+            transition: border-color 0.2s ease;
+        }
+
+        .theme-btn:hover {
+            border-color: var(--accent-color);
+        }
+
+        /* Hero Banner */
+        .hero-banner {
+            background: var(--banner-bg);
+            color: #ffffff;
+            padding: 28px 24px;
+            border-radius: 14px;
+            text-align: center;
+            margin-bottom: 24px;
+            box-shadow: 0 6px 18px var(--shadow-color);
+        }
+
+        .hero-banner img {
+            max-width: 100%;
+            max-height: 110px;
+            object-fit: contain;
+            border-radius: 8px;
+            margin-bottom: 14px;
+        }
+
+        .badge {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: #ffffff;
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 999px;
+            letter-spacing: 0.5px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .hero-banner h1 {
+            font-size: 1.35rem;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .hero-banner p {
+            font-size: 0.92rem;
+            opacity: 0.9;
+        }
+
+        /* Announcement Cards */
+        .announcement-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+            padding: 28px 26px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 14px var(--shadow-color);
+        }
+
+        .lang-label {
+            display: inline-block;
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--accent-color);
+            background-color: var(--accent-glow);
+            padding: 3px 10px;
+            border-radius: 6px;
+            margin-bottom: 12px;
+        }
+
+        .announcement-card h2 {
+            font-size: 1.2rem;
+            color: var(--text-heading);
+            margin-bottom: 14px;
+            line-height: 1.5;
+        }
+
+        .announcement-card p {
+            margin-bottom: 14px;
+            font-size: 0.98rem;
+        }
+
+        .announcement-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .highlight {
+            color: var(--text-heading);
+            font-weight: 700;
+        }
+
+        .hashtags {
+            margin-top: 16px;
+            padding-top: 14px;
+            border-top: 1px dashed var(--border-color);
+            font-size: 0.85rem;
+            color: var(--accent-color);
+            font-weight: 600;
+            word-spacing: 6px;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            padding: 18px 0 6px;
+        }
+
+        @media (max-width: 600px) {
+            .announcement-card {
+                padding: 20px 18px;
+            }
+            .hero-banner h1 {
+                font-size: 1.15rem;
+            }
+        }
+    </style>
+</head>
+<body class="dark-mode">
+
+    <div class="container">
+        <!-- Navigation Bar -->
+        <header class="top-bar">
+            <div class="brand">
+                <img src="bank.jpg" alt="HUOKAING THARA BANK Logo">
+                <span class="brand-title">HUOKAING THARA BANK 1 &amp; 2</span>
+            </div>
+            <button type="button" class="theme-btn" id="themeBtn" onclick="toggleTheme()">☀️ Light Mode</button>
+        </header>
+
+        <!-- Hero Banner -->
+        <section class="hero-banner">
+            <img src="secure_banking_portal_official_announcement.jpg" alt="Core System & Security Verification">
+            <div>
+                <span class="badge">🔒 Verified Security Release</span>
+            </div>
+            <h1>សេចក្តីជូនដំណឹងផ្លូវការ | Official Announcement</h1>
+            <p>Core Banking System &amp; Cybersecurity Infrastructure Upgrade</p>
+        </section>
+
+        <!-- Khmer Announcement -->
+        <article class="announcement-card" lang="km">
+            <span class="lang-label">ភាសាខ្មែរ • KHMER</span>
+            <h2>📢 សេចក្តីជូនដំណឹងស្តីពីការធ្វើឱ្យប្រសើរឡើងនូវប្រព័ន្ធស្នូល និងសុវត្ថិភាពធនាគារ</h2>
+            <p>
+                ធនាគារ <span class="highlight">ហួកាំង ថារ៉ា ១</span> និង <span class="highlight">ហួកាំង ថារ៉ា ២</span> មានកិត្តិយសសូមជម្រាបជូនអតិថិជនទាំងអស់ឱ្យបានជ្រាបថា ក្រោមការដឹកនាំដ៏ឈ្លាសវៃរបស់ <span class="highlight">លោកនាយក សេង ឆាត</span> ធនាគារយើងខ្ញុំបានបញ្ចប់ការដំឡើងប្រព័ន្ធស្នូល (Core System) និងប្រព័ន្ធការពារសុវត្ថិភាព រួមទាំងការធ្វើតេស្តសាកល្បង (Penetration Testing) ដោយជោគជ័យជាស្ថាពរ ដើម្បីផ្តល់ជូននូវសេវាកម្មហិរញ្ញវត្ថុដែលកាន់តែមានសុវត្ថិភាព រហ័ស និងទំនុកចិត្តខ្ពស់ជូនដល់អតិថិជន។
+            </p>
+            <p>
+                ក្នុងឱកាសដ៏វិសេសវិសាលនេះ ថ្នាក់ដឹកនាំ និងបុគ្គលិកទាំងអស់ សូមគោរពជូនពរ <span class="highlight">លោកនាយក សេង ឆាត</span> មានសុខភាពល្អបរិបូរណ៍ កម្លាំងពលំមាំមួន និងទទួលបានជោគជ័យគ្រប់ភារកិច្ច ដើម្បីបន្តដឹកនាំធនាគាររបស់យើងឱ្យកាន់តែរីកចម្រើនឈានទៅមុខជាលំដាប់។ 🙏
+            </p>
+            <p>
+                សូមអរគុណអតិថិជនទាំងអស់ដែលតែងតែគាំទ្រ និងជឿជាក់លើសេវាកម្មរបស់ <span class="highlight">ធនាគារ ហួកាំង ថារ៉ា</span>!
+            </p>
+        </article>
+
+        <!-- English Announcement -->
+        <article class="announcement-card" lang="en">
+            <span class="lang-label">ENGLISH • EN</span>
+            <h2>📢 Official Announcement: Core System &amp; Security Infrastructure Upgrade Completed</h2>
+            <p>
+                <span class="highlight">HUOKAING THARA BANK 1 &amp; 2</span> are pleased to inform our valued customers that, under the visionary leadership of our Director, <span class="highlight">Mr. Seng Chhat</span>, we have successfully completed the installation of our upgraded Core Banking System and Cybersecurity Infrastructure, including full penetration testing verification. This milestone ensures a faster, safer, and more reliable banking experience for all our customers.
+            </p>
+            <p>
+                On this occasion, the management and staff extend our warmest wishes to <span class="highlight">Director Seng Chhat</span> for continued good health, strength, and success in leading our bank toward greater growth and innovation. 🙏
+            </p>
+            <p>
+                Thank you for your continued trust and support in <span class="highlight">HUOKAING THARA BANK</span>!
+            </p>
+            <div class="hashtags">
+                #HuokaingTharaBank #ធនាគារហួកាំងថារ៉ា #CoreBankingUpgrade #CyberSecurity #SafeBanking #Announcement
+            </div>
+        </article>
+
+        <footer>
+            &copy; 2026 HUOKAING THARA BANK 1 &amp; 2. All rights reserved.
+        </footer>
+    </div>
+
+    <script>
+        function toggleTheme() {
+            const body = document.body;
+            const btn = document.getElementById('themeBtn');
+            body.classList.toggle('dark-mode');
+            const isDark = body.classList.contains('dark-mode');
+            btn.textContent = isDark ? '☀️ Light Mode' : '🌙 Dark Mode';
+            localStorage.setItem('theme', isDark ? 'dark' : 'light');
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const savedTheme = localStorage.getItem('theme');
+            const btn = document.getElementById('themeBtn');
+            if (savedTheme === 'light') {
+                document.body.classList.remove('dark-mode');
+                btn.textContent = '🌙 Dark Mode';
+            }
+        });
+    </script>
+</body>
+</html>
