@@ -57,6 +57,29 @@
         .container {
             max-width: 900px;
             width: 100%;
+            margin: 0 auto;
+        }
+
+        /* Centered Top Image */
+        .logo-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            margin: 0 auto 20px;
+            text-align: center;
+        }
+
+        .central-logo {
+            display: block;
+            margin: 0 auto;
+            max-width: 100%;
+            max-height: 180px;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            border-radius: 12px;
+            box-shadow: 0 6px 18px var(--shadow-color);
         }
 
         /* Top Bar */
@@ -119,14 +142,6 @@
             text-align: center;
             margin-bottom: 24px;
             box-shadow: 0 6px 18px var(--shadow-color);
-        }
-
-        .hero-banner img {
-            max-width: 100%;
-            max-height: 110px;
-            object-fit: contain;
-            border-radius: 8px;
-            margin-bottom: 14px;
         }
 
         .badge {
@@ -219,14 +234,21 @@
             .hero-banner h1 {
                 font-size: 1.15rem;
             }
+            .central-logo {
+                max-height: 140px;
+            }
         }
     </style>
-    <link rel="icon" href="bank.jpg">
 </head>
 <body class="dark-mode">
 
     <div class="container">
-        <!-- Navigation Bar -->
+        <!-- Centered Top Image -->
+        <div class="logo-container">
+            <img src="secure_banking_portal_official_announcement.jpg" alt="Core Banking System &amp; Cybersecurity Infrastructure Upgrade" class="central-logo">
+        </div>
+
+        <!-- Top Navigation Bar -->
         <header class="top-bar">
             <div class="brand">
                 <img src="bank.jpg" alt="HUOKAING THARA BANK Logo">
@@ -237,7 +259,6 @@
 
         <!-- Hero Banner -->
         <section class="hero-banner">
-            <img src="secure_banking_portal_official_announcement.jpg" alt="Core System & Security Verification">
             <div>
                 <span class="badge">🔒 Verified Security Release</span>
             </div>
